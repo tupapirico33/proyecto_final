@@ -1,0 +1,303 @@
+/* ===== BODY ===== */
+
+body{
+
+    margin:0;
+    padding:0;
+
+    font-family:Arial;
+
+    background-image:url("img/fondo.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* ===== CAJA ===== */
+
+.login-box{
+
+    width:500px;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:rgba(15,23,42,0.82);
+
+    backdrop-filter:blur(8px);
+
+    box-shadow:0 0 30px rgba(0,0,0,0.5);
+}
+
+/* ===== TITULO ===== */
+
+.header{
+
+    text-align:center;
+}
+
+.header h1{
+
+    color:#00e5ff;
+
+    font-size:45px;
+
+    margin-bottom:10px;
+}
+
+.header p{
+
+    color:white;
+
+    margin-bottom:30px;
+}
+
+/* ===== LOGIN ===== */
+
+.selector-login{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+.login-directo{
+
+    background:rgba(30,41,59,0.95);
+
+    padding:20px;
+
+    border-radius:20px;
+}
+
+/* ===== TITULOS ===== */
+
+.login-directo h3{
+
+    color:#00e5ff;
+
+    margin-bottom:15px;
+}
+
+/* ===== INPUTS ===== */
+
+input,
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#0f172a;
+
+    color:white;
+
+    font-size:15px;
+
+    box-sizing:border-box;
+}
+
+/* ===== BOTONES ===== */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:scale(1.03);
+}
+
+/* ===== LINEA ===== */
+
+.divider{
+
+    height:1px;
+
+    background:rgba(255,255,255,0.2);
+
+    margin:30px 0;
+}
+
+/* ===== REGISTRO ===== */
+
+.register h3{
+
+    color:white;
+
+    margin-bottom:15px;
+}
+/* ===== PANEL ===== */
+
+.panel-container{
+
+    width:900px;
+
+    margin:auto;
+
+    padding:30px;
+}
+
+/* ===== TOPBAR ===== */
+
+.topbar{
+
+    background:rgba(15,23,42,0.92);
+
+    padding:20px 30px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:30px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.topbar h2{
+
+    color:white;
+
+    margin:0;
+}
+
+.topbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* ===== CARDS ===== */
+
+.card{
+
+    background:rgba(15,23,42,0.92);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.card h1{
+
+    color:#00e5ff;
+
+    margin-bottom:10px;
+}
+
+.card h2{
+
+    color:#00e5ff;
+
+    margin-bottom:20px;
+}
+
+.card p{
+
+    color:white;
+}
+
+/* ===== TABLA ===== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+table th{
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:15px;
+}
+
+table td{
+
+    background:#1e293b;
+
+    color:white;
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* ===== HOVER ===== */
+
+table tr:hover td{
+
+    background:#334155;
+}
+.btn-login{
+
+    margin-top:10px;
+
+    width:100%;
+
+    display:block;
+}
+.login-directo form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
